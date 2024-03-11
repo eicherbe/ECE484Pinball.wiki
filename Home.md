@@ -58,5 +58,4 @@ Implementation
 The DFPlayer has a microSD card reader that can read files from the card. Audio will be transferred to the card using a computer. The DFPlayer also supports the SPI protocol which will be used to communicate with the arduino that controls the pinball machine. The DFPlayer also has built in volume control, track change, and other commands that can be implemented in the pinball machine via the arduino. The DFPlayer will be connected to a small speaker that will play music and sound effects.
 
 ### Schematic:
-See the code tab for an attached image of the schematic.
 ![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
