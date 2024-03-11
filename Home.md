@@ -59,3 +59,4 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 
 ### Schematic:
 See the code tab for an attached image of the schematic.
+![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
