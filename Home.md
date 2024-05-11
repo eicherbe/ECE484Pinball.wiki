@@ -59,3 +59,11 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 
 ### Schematic:
 ![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
+
+### Process
+#### Goalie
+#### Spinning Wheel
+#### Bumper
+For the bumper, we decided to go with copper tape around both the bumper itself and the playfield. Adding the copper tape to the playfield allows us to create a simple circuit, with the metal marble acting as a switch. When the metal marble connects the playfield and the bumper, voltage is sent from the playfield to the bumper, which then fires the solenoid to launch the marble.
+
+### Results
