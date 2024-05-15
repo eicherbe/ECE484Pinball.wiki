@@ -9,29 +9,22 @@ We propose to design and construct a pinball machine that uses a combination of 
 
 ### Features and Implementation:
 #### Goalie (IR Remote + Servo):
-Features
+#####Features
 The goalie mechanism will be controlled by an IR remote for two-player game experience and a servo. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay.
 
-Implementation
-The servo is powered by the arduino and the player mode will be controlled by the IR mode. Based on the input the arduino receives, it will set the servo to swivel on its own (1-player mode) or be controlled by the IR remote (2-player mode). Four buttons will be reserved for this function on the IR remote. Two buttons for the player mode options and two buttons for the direction of the servo. Each time one of the direction buttons is pressed, the servo will be incremented in that direction. When it reaches its limit, pressing the button in the same direction will have no effect.
+#####Implementation
+The servo is powered by the arduino, and the player mode will be controlled by a second player on a laptop. Based on the input the computer recieves via machine learning, the servo to swivel to mimic the movements of the second player on the camera.
 
-#### Lights (IR Remote):
+#### Bumper (Solenoid + Vibration Sensor):
 Features
-The pinball machine will include programmable LED lights, which can be controlled with an IR remote. These lights will enhance the visual appeal of the machine and provide feedback to the player during gameplay.
+A bumper will be implemented using solenoids and a vibration sensor. When the ball hits a bumper, the solenoids will activate, causing the bumper to move and create movement detected by the vibration sensor for scorekeeping.
 
 Implementation
-The lights will be controlled with an IR remote that will change based on the input of the user. They will remain constant during gameplay.
-
-#### Bumpers (Solenoids + Vibration Sensor):
-Features
-Bumpers will be implemented using solenoids and a vibration sensor. When the ball hits a bumper, the solenoids will activate, causing the bumper to move and create movement detected by the vibration sensor for scorekeeping.
-
-Implementation
-The vibration sensor will be attached to the solenoid via a 3D printed holder. When the solenoid is activated by the bumper, the vibration sensor contacts will close, and send a high digital signal to the arduino, and count the milliseconds (or number of times the sensor reports high) and translate that into a score.
+For the bumper, we decided to go with copper tape around both the bumper itself and the playfield. Adding the copper tape to the playfield allows us to create a simple circuit, with the metal marble acting as a switch. When the metal marble connects the playfield and the bumper, voltage is sent from the playfield to the bumper, which then fires the solenoid to launch the marble. When the solenoid is fired, a vibration sensor that is attached to the solenoid will detect the vibration of the solenoid being fired and record points.
 
 #### Split Tunnel (IR Sensors and 3D Printed):
 Features
-The split tunnel feature will be constructed using 3D printed parts. It will consist of one path splitting into multiple paths that the ball can travel through. It will use IR sensors to detect which path it goes to and determines how many points it will give. 
+The split tunnel feature will be constructed using 3D printed parts. It will consist of one path splitting into multiple paths that the ball can travel through. It will use IR sensors to detect which path it goes to and determines how many points it will give, with 10 points being awarded to the path closest to the wall, and 70 points awarded for the tunnel closest to the center of the machine. 
 
 Implementation
 The split tunnel will be 3D printed and attached to the left side of the machine. The angle of entry of the ball will determine the path it takes. The top of the tunnel will be removable in case the ball gets stuck.
@@ -64,6 +57,4 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 #### Goalie
 #### Spinning Wheel
 #### Bumper
-For the bumper, we decided to go with copper tape around both the bumper itself and the playfield. Adding the copper tape to the playfield allows us to create a simple circuit, with the metal marble acting as a switch. When the metal marble connects the playfield and the bumper, voltage is sent from the playfield to the bumper, which then fires the solenoid to launch the marble.
 
-### Results
