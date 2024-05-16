@@ -5,7 +5,7 @@ Members: Ben Eicher, Bradley Gartner, Carl Porter, Jerry Chen
 ## Proposal for Building a Pinball Machine:
 
 ### Introduction:
-We propose to design and construct a pinball machine that uses a combination of custom and premade components. Our pinball machine will feature a variety of interactive components, including a goalie, lights, bumpers, flippers, ball retrieval system, split tunnel, spinning wheel, scorekeeper, and sound effects/music. Each feature will be implemented using a combination of hardware components, sensors, and a microcontroller.
+We propose to design and construct a pinball machine that uses a combination of custom and premade components. Our pinball machine will feature a variety of interactive components, including a goalie, launcher, bumpers, flippers, ball retrieval system, split tunnel, spinning wheel, scorekeeper, and music. Each feature will be implemented using a combination of hardware components, sensors, and a microcontroller.
 
 ### Features and Implementation:
 #### Goalie (IR Remote + Servo):
@@ -26,35 +26,39 @@ For the bumper, we decided to go with copper tape around both the bumper itself 
 
 ![Bumper cross section](https://github.com/eicherbe/ECE484Pinball/blob/main/bumper%20print.png)
 
-
+#### Launcher (Solenoid):
+Features
+The launcher is the first user action in the game. The user must place the ball into play by hitting the button, which will launch the ball into the playing field.
+Implementation
+The launcher is implemented by having a solenoid controlled by a button. When the button on the side of the pinball machine is pressed, the solenoid will fire, which will launch the ball into the play area. In order to direct the ball into the play field, we 3D printed a wedge and wall to direct the ball where we wanted it to go.
 
 #### Split Tunnel (IR Sensors and 3D Printed):
 Features
-The split tunnel feature will be constructed using 3D printed parts. It will consist of one path splitting into multiple paths that the ball can travel through. It will use IR sensors to detect which path it goes to and determines how many points it will give, with 10 points being awarded to the path closest to the wall, and 70 points awarded for the tunnel closest to the center of the machine. 
+The split tunnel feature was constructed using 3D printed parts. It consists of multiple paths that the ball can travel through. It will use IR sensors to detect which path it goes to and determines how many points it will give, with 10 points being awarded to the path closest to the wall, and 50 points awarded for the tunnel closest to the center of the machine. 
 
 Implementation
-The split tunnel will be 3D printed and attached to the left side of the machine. The angle of entry of the ball will determine the path it takes. The top of the tunnel will be removable in case the ball gets stuck.
+The split tunnel was 3D printed and attached to the left side of the machine, with the IR sensor holder attached above the tunnels. The angle of entry of the ball will determine the path it takes. The top of the tunnel is open in order to access if the ball gets stuck.
 
 #### Spinning Wheel (Servo + 3D Printed):
 Features
-A spinning wheel will be implemented using a continuous servo and 3D printed components. The spinning wheel will add randomness to the game since it can move the ball in any direction.
+A spinning wheel is implemented using a continuous servo and 3D printed components. The spinning wheel will add randomness to the game since it can move the ball in any direction.
 
 Implementation
-The spinning wheel will be controlled by a continuous servo motor. The speed and direction of the spinning wheel will remain constant during gameplay.
+The spinning wheel is controlled by a continuous servo motor. The speed of the spinning wheel will remain constant during gameplay, with a randomly changing direction which is chosen via an array of predetermined times, and a random index chosen.
 
 #### Score Keeper (LCD):
 Features
-An LCD screen will serve as the scorekeeper, displaying the player's current score and other information throughout the game.
+The LCD screen serves as the scorekeeper, displaying the player's current score and other information throughout the game.
 
 Implementation
-The LCD will be updated based on the response of the sensors found throughout the board. The screen will have the current score displayed as well as the high score.
+The LCD will update based on the response of the sensors found throughout the board. The screen will have the current score displayed, as well as the time remaining in the game.
 
-#### Sound Effects & Music (Audio):
+#### Music (Audio):
 Features
-The pinball machine will feature a built-in audio system to provide sound effects and music during gameplay. Sound effects will activate depending on which sensors are activated during the game.
+The pinball machine features a built-in audio system to provide music during gameplay. Music will play in a set order, from start to finish of tracks.
 
 Implementation
-The DFPlayer has a microSD card reader that can read files from the card. Audio will be transferred to the card using a computer. The DFPlayer also supports the SPI protocol which will be used to communicate with the arduino that controls the pinball machine. The DFPlayer also has built in volume control, track change, and other commands that can be implemented in the pinball machine via the arduino. The DFPlayer will be connected to a small speaker that will play music and sound effects.
+The DFPlayer has a microSD card reader that can read files from the card. Audio will be transferred to the card using a computer. The DFPlayer also supports the SPI protocol which will be used to communicate with the arduino that controls the pinball machine. The DFPlayer also has built in volume control, track change, and other commands that can be implemented in the pinball machine via the arduino. The DFPlayer will be connected to a small speaker that will play music from various Mario Kart tracks and Space Cadet from Windows 3D Pinball.
 
 ### Schematic:
 ![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
