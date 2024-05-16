@@ -17,9 +17,11 @@ The servo is powered by the Arduino, and the player mode will be controlled by a
 
 #### Bumper (Solenoid + Vibration Sensor):
 Features
+
 A bumper will be implemented using solenoids and a vibration sensor. When the ball hits a bumper, the solenoids will activate, causing the bumper to move and create movement detected by the vibration sensor for scorekeeping.
 
 Implementation
+
 For the bumper, we decided to go with copper tape around both the bumper itself and the playfield. Adding the copper tape to the playfield allows us to create a simple circuit, with the metal marble acting as a switch. When the metal marble connects the playfield and the bumper, voltage is sent from the playfield to the bumper, which then fires the solenoid to launch the marble. When the solenoid is fired, a vibration sensor that is attached to the solenoid will detect the vibration of the solenoid being fired and record points.
 
 **Figure: Cross Section of Bumper Model**
@@ -28,36 +30,47 @@ For the bumper, we decided to go with copper tape around both the bumper itself 
 
 #### Launcher (Solenoid):
 Features
+
 The launcher is the first user action in the game. The user must place the ball into play by hitting the button, which will launch the ball into the playing field.
+
 Implementation
+
 The launcher is implemented by having a solenoid controlled by a button. When the button on the side of the pinball machine is pressed, the solenoid will fire, which will launch the ball into the play area. In order to direct the ball into the play field, we 3D printed a wedge and wall to direct the ball where we wanted it to go.
 
 #### Split Tunnel (IR Sensors and 3D Printed):
 Features
+
 The split tunnel feature was constructed using 3D printed parts. It consists of multiple paths that the ball can travel through. It will use IR sensors to detect which path it goes to and determines how many points it will give, with 10 points being awarded to the path closest to the wall, and 50 points awarded for the tunnel closest to the center of the machine. 
 
 Implementation
+
 The split tunnel was 3D printed and attached to the left side of the machine, with the IR sensor holder attached above the tunnels. The angle of entry of the ball will determine the path it takes. The top of the tunnel is open in order to access if the ball gets stuck.
 
 #### Spinning Wheel (Servo + 3D Printed):
 Features
+
 A spinning wheel is implemented using a continuous servo and 3D printed components. The spinning wheel will add randomness to the game since it can move the ball in any direction.
 
 Implementation
+
 The spinning wheel is controlled by a continuous servo motor. The speed of the spinning wheel will remain constant during gameplay, with a randomly changing direction which is chosen via an array of predetermined times, and a random index chosen.
 
 #### Score Keeper (LCD):
 Features
+
 The LCD screen serves as the scorekeeper, displaying the player's current score and other information throughout the game.
 
 Implementation
+
 The LCD will update based on the response of the sensors found throughout the board. The screen will have the current score displayed, as well as the time remaining in the game.
 
 #### Music (Audio):
 Features
+
 The pinball machine features a built-in audio system to provide music during gameplay. Music will play in a set order, from start to finish of tracks.
 
 Implementation
+
 The DFPlayer has a microSD card reader that can read files from the card. Audio will be transferred to the card using a computer. The DFPlayer also supports the SPI protocol which will be used to communicate with the arduino that controls the pinball machine. The DFPlayer also has built in volume control, track change, and other commands that can be implemented in the pinball machine via the arduino. The DFPlayer will be connected to a small speaker that will play music from various Mario Kart tracks and Space Cadet from Windows 3D Pinball.
 
 ### Schematic:
