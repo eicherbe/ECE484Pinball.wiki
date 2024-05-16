@@ -10,9 +10,11 @@ We propose to design and construct a pinball machine that uses a combination of 
 ### Features and Implementation:
 #### Goalie (IR Remote + Servo):
 Features
+
 The goalie mechanism will be controlled by an IR remote for two-player game experience and a servo. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay.
 
 Implementation
+
 The servo is powered by the Arduino, and the player mode will be controlled by a second player on a laptop. Based on the input the computer recieves via machine learning, the servo to swivel to mimic the movements of the second player on the camera.
 
 #### Bumper (Solenoid + Vibration Sensor):
