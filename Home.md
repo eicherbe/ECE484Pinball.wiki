@@ -64,10 +64,16 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 * Solenoids (x3): $30.00
 * Spring Kit (x1): $8.99
 * Car Door Lock Actuators (x2): $8.99
-* IR Sensors (x5): $price
-* Continuous Servo (x1): $price
+* IR Sensors (x5): $10.00
+* Continuous Servo (x2): $10.00
 * Speaker (x1): $3.00
 * Arduino Uno (x4): $108.00
+* 9 Volt Battery (x4): $10.00
+* Copper Tape [Bought from Blake and Chris] (x1): $1.00
+* LCD (x1): $13.00
+* 3D Filament Spool (x1): $15.00
+* Wire (1/2 spool 12 gauge) (x1): $7.50
+TOTAL: $225.48
 
 ### Time Spent
 
