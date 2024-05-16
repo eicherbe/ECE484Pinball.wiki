@@ -21,6 +21,7 @@ A bumper will be implemented using solenoids and a vibration sensor. When the ba
 
 Implementation
 For the bumper, we decided to go with copper tape around both the bumper itself and the playfield. Adding the copper tape to the playfield allows us to create a simple circuit, with the metal marble acting as a switch. When the metal marble connects the playfield and the bumper, voltage is sent from the playfield to the bumper, which then fires the solenoid to launch the marble. When the solenoid is fired, a vibration sensor that is attached to the solenoid will detect the vibration of the solenoid being fired and record points.
+
 ![Bumper cross section](https://github.com/eicherbe/ECE484Pinball/blob/main/bumper%20print.png)
 
 #### Split Tunnel (IR Sensors and 3D Printed):
