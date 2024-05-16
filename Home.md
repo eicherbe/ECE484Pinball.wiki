@@ -13,7 +13,7 @@ Features
 The goalie mechanism will be controlled by an IR remote for two-player game experience and a servo. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay.
 
 Implementation
-The servo is powered by the arduino, and the player mode will be controlled by a second player on a laptop. Based on the input the computer recieves via machine learning, the servo to swivel to mimic the movements of the second player on the camera.
+The servo is powered by the Arduino, and the player mode will be controlled by a second player on a laptop. Based on the input the computer recieves via machine learning, the servo to swivel to mimic the movements of the second player on the camera.
 
 #### Bumper (Solenoid + Vibration Sensor):
 Features
@@ -63,6 +63,7 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 ### Schematic:
 ![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
 
+
 ### Cost Of Project
 
 * Solenoids (x3): $30.00
@@ -77,7 +78,7 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 * LCD (x1): $13.00
 * 3D Filament Spool (x1): $15.00
 * Wire (1/2 spool 12 gauge) (x1): $7.50
-TOTAL: $225.48
+* TOTAL: $225.48
 
 ### Time Spent
 
