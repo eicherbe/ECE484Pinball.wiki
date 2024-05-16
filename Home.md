@@ -59,8 +59,17 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 ### Schematic:
 ![Schematic Image](https://github.com/eicherbe/ECE484Pinball/blob/main/Pinball_Design_MK1.jpg)
 
-### Process
-#### Goalie
-#### Spinning Wheel
-#### Bumper
+### Cost Of Project
+
+* Solenoids (x3): $30.00
+* Spring Kit (x1): $8.99
+* Car Door Lock Actuators (x2): $8.99
+* IR Sensors (x5): $price
+* Continuous Servo (x1): $price
+* Speaker (x1): $3.00
+* Arduino Uno (x4): $108.00
+
+### Time Spent
+
+
 
