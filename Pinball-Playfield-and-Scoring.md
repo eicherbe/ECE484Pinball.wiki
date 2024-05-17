@@ -8,6 +8,7 @@ To add some scoring elements to our pinball machine, a split tunnel and some goa
 ### IR Sensors
 Five infrared obstacle avoidance sensors were used to control the scoring of the game. Whenever the pinball passes through these sensors, a low signal is sent to the Arduino. Based on which sensor sends the signal, a pre-determined number of points will be awarded to the player. Two of these IR sensors are located above the split tunnel while the remaining three are located underneath the board in front of the goals.
 
-### LCD
+### I2C LCD
+A 4x20 LCD screen was used to keep time and score. It was decided to allow for 120 seconds of gameplay. The Time is displayed at the top of the screen and updates each second, counting down from 120. The total score is displayed at the bottom of the screen and updates each time the player earns additional points.
 
 ### Spinning Wheel
