@@ -15,7 +15,7 @@ The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, 
 
 Implementation
 
-The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera.
+The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
 
 #### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
 Features
@@ -24,7 +24,7 @@ The flipper mechanism is controlled by an IR remote to add a unique way for oper
 
 Implementation
 
-The IR remote sends a unique signal to the receiver for the Arduino to control. The top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver).
+The IR remote sends a unique signal to the receiver for the Arduino to control. The top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver). The second actuator can be wired similar to the first (using in3, in4, and enB on the L298N) and the IR receiver can be connected to any digital pin.
 ![actuator](https://github.com/eicherbe/ECE484Pinball/assets/158392727/2b978ac6-ec98-42c6-b2e7-288e08212bb6)
 
 #### Bumper (Solenoid + Vibration Sensor):
