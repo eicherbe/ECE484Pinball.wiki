@@ -24,7 +24,8 @@ The flipper mechanism is controlled by an IR remote to add a unique way for oper
 
 Implementation
 
-The IR remote sends a unique signal to the receiver for the Arduino to control. The top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. 
+The IR remote sends a unique signal to the receiver for the Arduino to control. The top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver).
+![actuator](https://github.com/eicherbe/ECE484Pinball/assets/158392727/2b978ac6-ec98-42c6-b2e7-288e08212bb6)
 
 #### Bumper (Solenoid + Vibration Sensor):
 Features
