@@ -24,7 +24,7 @@ Three circular goals are located in the back of the play field. The two goals lo
 #### Implementation
 Three holes were drilled into the board of the playfield. These size of these holes were cut to ensure the ball could fall through the machine and return to the player. To keep consistency with the theme of the pinball machines, we opted to stylize the corner goals as Warp Pipes from the Super Mario Bros. games. A ramp was designed and printed to allow the ball to reach the top of the pipe before dropping down into the board. To track the score of the game, IR sensors were mounted under the playfield and would detect when a ball passed through the board. Based on which hole through which the ball fell, a set number of points would be awarded to the player. The score distribution is 500 points for the corner goals, and 1000 points for the middle goal.
 
-### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
+### Flippers (IR Remote + L298N Motor Driver + Car Actuators):
 #### Features
 The flipper mechanism is controlled by an IR remote to add a unique way for operating them. This implementation also gives a possible option for people with disabilities to use pinball machines. 
 
