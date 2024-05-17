@@ -19,6 +19,9 @@ The following digram shows the power distribution and pin layout when all compon
 
 <img width="450" alt="Combined_Schematic" src="https://github.com/eicherbe/ECE484Pinball/assets/144960754/f8dac19b-9dce-4016-8315-368e9a267150">
 
-The following link will take you to the code that made all of these pieces operational.
+## Code
+The following link will take you to the code that made all of these pieces operational. The following code was written through the Arduino IDE.
+https://github.com/eicherbe/ECE484Pinball/blob/main/484_Playfield.ino
 
+## Demo
 The following link will take you to a live demo. There, you will be able to see the LCD and spinning wheel in action. 
