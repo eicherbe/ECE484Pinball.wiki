@@ -88,7 +88,7 @@ The DFPlayer has a microSD card reader that can read files from the card. Audio 
 Using information from the sections above, connect all the sensors together based on your desired layout. You can use hot glue or other methods to connect all the 3D printed components and sensors. Files for Arduino Uno and L298N mounts were provided to connect to the pinball machine. Refer to the schematic section and photos to see where everything is placed.
 
 ### Schematic:
-<img src="https://github.com/eicherbe/ECE484Pinball/blob/main/ECE_484_Final_Schematic.png" alt="Schematic Image" width="350">
+<img src="https://github.com/eicherbe/ECE484Pinball/blob/main/ECE_484_Final_Schematic.png" alt="Schematic Image" width="750">
 
 
 ### Cost Of Project
