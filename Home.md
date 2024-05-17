@@ -14,7 +14,7 @@ We proposed to design and construct a Mario themed pinball machine that uses a c
 The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, and a servo for a two-player game experience. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay.
 
 #### Implementation
-The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
+The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to perform facial detection. Once the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. The data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
 ![Servo](https://github.com/eicherbe/ECE484Pinball/assets/158392727/299ebc2a-1d26-44e0-930e-e894e6254fa3)
 
 ### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
@@ -83,7 +83,6 @@ Using information from the sections above, connect all the sensors together base
 <img src="https://github.com/eicherbe/ECE484Pinball/blob/main/ECE_484_Final_Schematic.png" alt="Schematic Image" width="350">
 
 
-
 ### Cost Of Project
 
 * Solenoids (x3): $30.00
@@ -102,6 +101,11 @@ Using information from the sections above, connect all the sensors together base
 
 ### Time Spent
 
+For this project, our group spent quite a lot of time working on proposing, drafting ideas, and building the machine. With our multiple meetings to draft ideas, 3D print parts needed, and build the machine, we believe that we spent approximately 40 hours of work.
+
+## Video Demonstration
+
+[https://www.youtube.com/watch?v=Ql-Cu-7Gxs4](Link to Demo Video)
 
 
 
