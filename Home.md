@@ -8,7 +8,7 @@ Members: Ben Eicher, Bradley Gartner, Carl Porter, Jerry Chen
 We propose to design and construct a pinball machine that uses a combination of custom and premade components. Our pinball machine will feature a variety of interactive components, including a goalie, launcher, bumpers, flippers, ball retrieval system, split tunnel, spinning wheel, scorekeeper, and music. Each feature will be implemented using a combination of hardware components, sensors, and a microcontroller.
 
 ### Features and Implementation:
-#### Goalie (IR Remote + Servo):
+#### Goalie (Laptop + Arduino + Servo):
 Features
 
 The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, and a servo for a two-player game experience. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay.
@@ -16,6 +16,15 @@ The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, 
 Implementation
 
 The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera.
+
+#### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
+Features
+
+The flipper mechanism is controlled by an IR remote to add a unique way for operating them. This implementation also gives a possible option for people with disabilities to use pinball machines. 
+
+Implementation
+
+The IR remote sends a unique signal to the receiver for the Arduino to control. The top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. 
 
 #### Bumper (Solenoid + Vibration Sensor):
 Features
