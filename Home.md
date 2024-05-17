@@ -5,7 +5,7 @@ Members: Ben Eicher, Bradley Gartner, Carl Porter, Jerry Chen
 ## Proposal for Building a Pinball Machine:
 
 ## Introduction:
-We propose to design and construct a pinball machine that uses a combination of custom and premade components. Our pinball machine will feature a variety of interactive components, including a goalie, launcher, bumpers, flippers, ball retrieval system, split tunnel, spinning wheel, scorekeeper, and music. Each feature will be implemented using a combination of hardware components, sensors, and a microcontroller.
+We proposed to design and construct a Mario themed pinball machine that uses a combination of custom and premade components. Our pinball machine will feature a variety of interactive components, including a goalie, launcher, bumper, flippers, split tunnel, spinning wheel, scorekeeper, and music. Each feature will be implemented using a combination of hardware components, sensors, a laptop or Raspberry Pi, and a microcontroller.
 
 ## Features and Implementation:
 
