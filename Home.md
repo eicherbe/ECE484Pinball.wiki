@@ -76,7 +76,7 @@ The pinball machine features a built-in audio system to provide music during gam
 The DFPlayer has a microSD card reader that can read files from the card. Audio will be transferred to the card using a computer. The DFPlayer also supports the SPI protocol which will be used to communicate with the arduino that controls the pinball machine. The DFPlayer also has built in volume control, track change, and other commands that can be implemented in the pinball machine via the arduino. The DFPlayer will be connected to a small speaker that will play music from various Mario Kart tracks and Space Cadet from Windows 3D Pinball.
 
 ### Assembly:
-Using information from the sections above, connect all the sensors together based on the instructions. You can use hot glue or other methods to connect all the 3D printed components and sensors. Files for Arduino Uno and L298N mounts were provided to connect to the pinball machine. Refer to the schematic section and photos to see where everything is placed.
+Using information from the sections above, connect all the sensors together based on your desired layout. You can use hot glue or other methods to connect all the 3D printed components and sensors. Files for Arduino Uno and L298N mounts were provided to connect to the pinball machine. Refer to the schematic section and photos to see where everything is placed.
 
 ### Schematic:
 <img src="https://github.com/eicherbe/ECE484Pinball/blob/main/ECE_484_Final_Schematic.png" alt="Schematic Image" width="350">
