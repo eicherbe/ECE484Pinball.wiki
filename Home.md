@@ -17,6 +17,13 @@ The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, 
 The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to perform facial detection. Once the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. The data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
 ![Servo](https://github.com/eicherbe/ECE484Pinball/assets/158392727/299ebc2a-1d26-44e0-930e-e894e6254fa3)
 
+### Goals (IR Sensors and 3D Printed):
+#### Features
+Three circular goals are located in the back of the play field. The two goals located in the left and right corners of the board are each worth 500 points, while the goal in the middle of the board is worth 1000 points.
+
+#### Implementation
+Three holes were drilled into the board of the playfield. These size of these holes were cut to ensure the ball could fall through the machine and return to the player. To keep consistency with the theme of the pinball machines, we opted to stylize the corner goals as Warp Pipes from the Super Mario Bros. games. A ramp was designed and printed to allow the ball to reach the top of the pipe before dropping down into the board. To track the score of the game, IR sensors were mounted under the playfield and would detect when a ball passed through the board. Based on which hole through which the ball fell, a set number of points would be awarded to the player. The score distribution is 500 points for the corner goals, and 1000 points for the middle goal.
+
 ### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
 #### Features
 The flipper mechanism is controlled by an IR remote to add a unique way for operating them. This implementation also gives a possible option for people with disabilities to use pinball machines. 
@@ -61,13 +68,14 @@ The physical spinning wheel is a 3D printed piece with a Power Star on top to ke
 
 <img width="400" alt="Continuous_Servo_Schematic" src="https://github.com/eicherbe/ECE484Pinball/assets/144960754/36666f93-66ef-407d-8e3e-c7d0eb1d5445">
 
-
-### Score Keeper (LCD):
+### Score Keeper (I2C LCD):
 #### Features
-The LCD screen serves as the scorekeeper, displaying the player's current score and other information throughout the game.
+A 4x20 LCD screen was used as the time and score keeper. The player has 120 seconds to score as many points as possible.
 
 #### Implementation
-The LCD will update based on the response of the sensors found throughout the board. The screen will have the current score displayed, as well as the time remaining in the game.
+There are two parts to the LCD display; time and scoring. The timer is displayed on the top of the screen and updates each second, counting down from 120. The bottom half is dedicated to the scoring of the game. Whenever one of the five IR sensors scattered around the board triggers, the respective score will be added to the total and the LCD screen will update. An I2C LCD was used and the wiring diagram can be seen below.
+
+<img width="400" alt="LCD_Schematic" src="https://github.com/eicherbe/ECE484Pinball/assets/144960754/bae4dbbc-34d6-40a3-8e34-a60c8ede13ee">
 
 ### Music (Audio):
 #### Features
