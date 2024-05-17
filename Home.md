@@ -111,6 +111,20 @@ Using information from the sections above, connect all the sensors together base
 
 For this project, our group spent quite a lot of time working on proposing, drafting ideas, and building the machine. With our multiple meetings to draft ideas, 3D print parts needed, and build the machine, we believe that we spent approximately 40 hours of work.
 
+### Final Design:
+
+Front:
+![front](https://github.com/eicherbe/ECE484Pinball/assets/158392727/f0bcfc37-6f0f-44ed-b8a9-68a068c0b579)
+
+Left:
+![Left](https://github.com/eicherbe/ECE484Pinball/assets/158392727/9914f21f-2944-4e3b-81ba-9cab97b92670)
+
+Right:
+![right](https://github.com/eicherbe/ECE484Pinball/assets/158392727/059c40ab-c2ea-4b48-a64d-041d40068572)
+
+Back:
+![back](https://github.com/eicherbe/ECE484Pinball/assets/158392727/ace9c805-a728-41f0-9e03-5fa2059e9993)
+
 ## Video Demonstration
 
 [Link To Demo](https://www.youtube.com/watch?v=Ql-Cu-7Gxs4)
