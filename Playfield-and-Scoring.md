@@ -12,3 +12,13 @@ Five infrared obstacle avoidance sensors were used to control the scoring of the
 A 4x20 LCD screen was used to keep time and score. It was decided to allow for 120 seconds of gameplay. The time is displayed at the top of the screen and updates each second, counting down from 120. The total score is displayed at the bottom of the screen and updates each time the player earns additional points.
 
 ### Spinning Wheel
+The spinning wheel on the right side of the playfield was implemented using a continuous servo and 3D printed components. The physical spinning wheel is a 3D printed piece with a Power Star on top to keep consistent with the Super Mario theme. The spinning wheel is controlled by a continuous servo motor mounted underneath the playfield. The speed of the spinning wheel remains constant during gameplay. However, the direction and duration of rotation will be changed throughout the game by the Arduino. An array was initialized containing 10 different durations. These durations are chosen at random and the direction is changed on every other selection. For instance, the wheel could spin clockwise for 3 seconds, then counterclockwise for 4 seconds, and then clockwise again for 2 seconds.
+
+## Schematic
+The following digram shows the power distribution and pin layout when all components are wired into one Arduino board. This layout is a representation of the actual layout used in the pinball machine.
+
+<img width="450" alt="Combined_Schematic" src="https://github.com/eicherbe/ECE484Pinball/assets/144960754/f8dac19b-9dce-4016-8315-368e9a267150">
+
+The following link will take you to the code that made all of these pieces operational.
+
+The following link will take you to a live demo. There, you will be able to see the LCD and spinning wheel in action. 
