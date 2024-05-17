@@ -15,6 +15,7 @@ The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, 
 
 #### Implementation
 The servo is controlled by the laptop or Raspberry Pi and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
+![Servo](https://github.com/eicherbe/ECE484Pinball/assets/158392727/299ebc2a-1d26-44e0-930e-e894e6254fa3)
 
 ### Flippers(IR Remote + L298N Motor Driver + Car Actuators):
 #### Features
